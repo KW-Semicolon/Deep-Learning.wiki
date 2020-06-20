@@ -4,12 +4,18 @@
 ( ⚠ This project is a source code copyrighted by the Korea Copyright Commission, and it is difficult to reuse and distribute yet. ⚠ )
 
 
+
+
 - 딥러닝
 - 개발자 : 추호성 (HoSungChoo) , 최유림 (ChoiYuLim)
 - SW개발환경 (툴,언어) : Spyder, Keras
 
 
+
+
 최대, 최소 혈압 예측을 위해 딥러닝을 이용한 모델을 제작해야 했고, 정확한 모델을 만들기 위해 입력, 출력, 내부 구조 등 다양한 변수들을 설정해야 했다. 따라서 다음과 같은 모델을 제작했다. 
+
+
 
 
 
@@ -18,8 +24,12 @@
 
 
 
+
+
 - 모델 구조
   : Input Layer는 9개, Hidden Layer는 1층에 25개, Output Layer는 2개의 뉴런으로 구성되어 있다. ME = 9.2 STD = 11.9 라는 결과가 나왔다.
+
+
 
 
 
