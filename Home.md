@@ -3,15 +3,11 @@
 ⚠ 이 프로젝트는 한국저작권위원회에 저작권이 등록된 소스코드로, 재사용 및 배포가 어렵습니다. ⚠
 ( ⚠ This project is a source code copyrighted by the Korea Copyright Commission, and it is difficult to reuse and distribute yet. ⚠ )
 
-===========
-===========
-===========
+
 - 딥러닝
 - 개발자 : 추호성 (HoSungChoo) , 최유림 (ChoiYuLim)
 - SW개발환경 (툴,언어) : Spyder, Keras
 
-===========
-===========
 
 최대, 최소 혈압 예측을 위해 딥러닝을 이용한 모델을 제작해야 했고, 정확한 모델을 만들기 위해 입력, 출력, 내부 구조 등 다양한 변수들을 설정해야 했음
 따라서 다음과 같은 모델을 제작. 
